@@ -1,4 +1,3 @@
-# Retail Sales Analysis
 
 ## Project Overview
 An Excel-based retail sales data analysis project.
